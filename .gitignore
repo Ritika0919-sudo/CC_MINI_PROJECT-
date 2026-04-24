@@ -1,0 +1,5 @@
+node_modules/
+uploads/
+*.exe
+*.log
+.DS_Store
